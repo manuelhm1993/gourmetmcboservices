@@ -1,296 +1,358 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GMS | Gourmet Maracaibo Service C.A. – Suministros corporativos con sello de calidad gastronómica</title>
-<meta name="description" content="Logística integral de suministros corporativos, carnicería de alta gama, víveres, frutas y verduras, y catering para empresas en Maracaibo, Zulia. Desde 2013.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: { extend: {
-      fontFamily: { sans: ['Manrope', 'Helvetica Neue', 'Arial', 'sans-serif'] },
-      colors: { forest: '#2D4A27', leaf: '#4D7745', lime: '#F0F2B6', sky: '#A0C8FF', coral: '#F26E43', cream: '#F8F5F0', night: '#232B22' }
-    } }
-  };
-</script>
-<style>
-  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-  .title { font-weight: 400; text-transform: uppercase; line-height: .95; letter-spacing: -.02em; font-size: clamp(2.4rem, 8vw, 5.5rem); }
-  .ph { display: flex; align-items: center; justify-content: center; text-align: center; padding: 1rem; font-size: .75rem;
-        background: repeating-linear-gradient(45deg, rgba(45,74,39,.10) 0 12px, rgba(45,74,39,.04) 12px 24px); color: #2D4A27; min-height: 12rem; }
-  .ph img { width: 100%; height: 100%; object-fit: cover; }
-  :focus-visible { outline: 3px solid #F26E43; outline-offset: 3px; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GMS | Gourmet Maracaibo Service C.A. – Suministros corporativos y Brochure</title>
+  <meta name="description" content="Logística integral de suministros corporativos, carnicería de alta gama, víveres, frutas y verduras, y catering para empresas en Maracaibo, Zulia. Desde 2013.">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/img/logo.jpeg">
+
+  <!-- Open Graph / WhatsApp / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gourmetmcboservices.com/">
+  <meta property="og:title" content="GMS | Gourmet Maracaibo Service C.A.">
+  <meta property="og:description" content="Suministros corporativos con sello de calidad gastronómica en Maracaibo, Zulia. Consulta nuestro Brochure de Servicios.">
+  <meta property="og:image" content="https://gourmetmcboservices.com/assets/img/logo.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#2D4A27">
+
+  <!-- Tipografía y Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Manrope', 'Helvetica Neue', 'Arial', 'sans-serif'] },
+          colors: {
+            forest: '#2D4A27',
+            leaf: '#4D7745',
+            lime: '#F0F2B6',
+            sky: '#A0C8FF',
+            coral: '#F26E43',
+            cream: '#F8F5F0',
+            night: '#232B22'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+    .title {
+      font-weight: 400;
+      text-transform: uppercase;
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      font-size: clamp(2.2rem, 6.5vw, 4.5rem);
+    }
+    :focus-visible { outline: 3px solid #F26E43; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
 </head>
-<body class="font-sans text-forest bg-cream antialiased">
+<body class="font-sans text-forest bg-cream antialiased selection:bg-lime selection:text-forest">
 
-<!-- Cabecera -->
-<header class="fixed top-0 inset-x-0 z-40 bg-cream/95 backdrop-blur border-b border-forest/15">
-  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
-    <a href="#inicio" class="font-extrabold tracking-tight text-xl" aria-label="GMS, ir al inicio">GMS <span class="font-light text-sm">C.A</span></a>
-    <nav class="hidden md:flex gap-6 text-sm" aria-label="Principal" id="nav"></nav>
-    <a data-wa href="#" class="bg-forest text-lime text-sm font-semibold px-4 py-2 rounded-full">Escríbenos</a>
-  </div>
-</header>
+  <!-- Cabecera (Solo Logo, sin texto redundante) -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-cream/95 backdrop-blur border-b border-forest/15">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="inline-flex items-center py-1 group" aria-label="GMS C.A., ir al inicio">
+        <!-- Logo GMS Vectorial en Verde Corporativo (#2D4A27) -->
+        <svg class="h-11 w-auto text-forest group-hover:text-leaf transition-colors" viewBox="0 0 320 135" fill="currentColor" aria-hidden="true">
+          <!-- Arco superior estilo swoosh -->
+          <path d="M98 28 C135 4, 198 6, 232 30 C196 15, 142 15, 114 31 Z"/>
+          <!-- Siglas GMS -->
+          <text x="160" y="78" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="2" text-anchor="middle">GMS</text>
+          <!-- C.A -->
+          <text x="166" y="106" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="1.5" text-anchor="middle">C.A</text>
+          <!-- Arco inferior estilo swoosh -->
+          <path d="M92 84 C108 116, 152 126, 194 114 C154 118, 120 107, 108 84 Z"/>
+        </svg>
+      </a>
 
-<main>
-<!-- 1. Portada -->
-<section id="inicio" class="pt-16 bg-leaf text-white">
-  <div class="ph !min-h-[22rem] md:!min-h-[30rem] !text-white/80" data-img="portada" style="background:linear-gradient(#2D4A27aa,#4D7745)">
-    <h1 class="title text-white max-w-4xl">Sello de calidad gastronómica</h1>
-  </div>
-  <div class="max-w-6xl mx-auto px-5 py-10 flex flex-wrap justify-between gap-4 text-lg">
-    <p>Suministros<br>corporativos</p>
-    <p class="md:text-right">Con sello de calidad<br>gastronómica</p>
-  </div>
-</section>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold" aria-label="Principal">
+        <a href="#nosotros" class="hover:text-leaf transition-colors">Quiénes somos</a>
+        <a href="#contacto" class="hover:text-leaf transition-colors">Contacto</a>
+      </nav>
 
-<!-- 2. Quiénes somos -->
-<section id="nosotros" class="bg-lime py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12">Quiénes somos</h2>
-    <div class="grid md:grid-cols-2 gap-10 items-start">
-      <div class="space-y-5 max-w-prose">
-        <p>GMS es una empresa zuliana fundada en 2013, especializada en logística integral de suministros corporativos.</p>
-        <p>Nuestro diferencial radica en combinar una operación eficiente con un profundo criterio gastronómico; esto nos permite ir más allá de la distribución tradicional para seleccionar y curar cada producto con la experticia de quien conoce a fondo la cocina y tiene altos estándares de calidad.</p>
-      </div>
-      <div class="ph min-h-[16rem]" data-img="quienes-somos">Foto: equipo cargando la camioneta</div>
-    </div>
-  </div>
-</section>
-
-<!-- 3. Misión y visión -->
-<section class="bg-leaf py-20">
-  <div class="max-w-xl mx-auto px-5">
-    <div class="bg-coral p-6 md:p-8 space-y-6">
-      <div class="ph min-h-[14rem]" data-img="mision">Foto: equipo en bodega</div>
-      <div><h2 class="font-extrabold mb-2">Nuestra misión</h2>
-        <p>Proveer soluciones integrales de abastecimiento con altos estándares de calidad en alimentos y catering, respondiendo a las necesidades operativas de nuestros clientes con una logística puntual y un servicio consistente.</p></div>
-      <div><h2 class="font-extrabold mb-2">Nuestra visión</h2>
-        <p>Consolidarnos como la empresa líder en la gestión de suministros corporativos en el Zulia y a nivel nacional, reconocidos por nuestra capacidad de respuesta, la diversidad de nuestro catálogo y el impacto positivo en las empresas que confían en nosotros.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. Objetivos -->
-<section class="bg-sky py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12 text-center">Objetivos corporativos</h2>
-    <dl id="objetivos" class="grid sm:grid-cols-2 gap-x-12 gap-y-8 max-w-3xl mx-auto"></dl>
-    <div class="grid grid-cols-2 gap-2 mt-14">
-      <div class="ph min-h-[16rem]" data-img="obj-1">Foto: selección de limones</div>
-      <div class="ph min-h-[16rem]" data-img="obj-2">Foto: caja de víveres</div>
-    </div>
-  </div>
-</section>
-
-<!-- 5. Catálogo -->
-<section id="servicios" class="bg-cream py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12">Catálogo de servicios</h2>
-    <div id="catalogo" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-forest/30 border border-forest/30"></div>
-  </div>
-</section>
-
-<!-- 6. Catering -->
-<section id="catering" class="bg-cream pb-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12 text-center">Catering para empresas</h2>
-    <div class="grid md:grid-cols-2 gap-8 items-center">
-      <div class="grid grid-cols-2 gap-2">
-        <div class="ph min-h-[12rem]" data-img="cat-1">Foto: platos servidos</div>
-        <div class="ph min-h-[12rem]" data-img="cat-2">Foto: bandejas apiladas</div>
-      </div>
-      <p class="text-lg max-w-prose">Al solicitar una gestión de catering para empresas, eventos corporativos o comedores industriales, nos encargamos desde su inicio: compra de alimentos, elaboración de comidas y entrega en sitio.</p>
-    </div>
-  </div>
-</section>
-
-<!-- 7. Capacidades -->
-<section class="bg-night text-lime py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12">Capacidades del servicio</h2>
-    <div id="capacidades" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-  </div>
-</section>
-
-<!-- 8. Experiencia -->
-<section class="bg-lime py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-10">Experiencia en el mercado</h2>
-    <div class="grid md:grid-cols-2 gap-10">
-      <div class="ph min-h-[20rem]" data-img="experiencia">Foto: descarga de mercancía</div>
-      <div>
-        <p class="max-w-prose mb-8">Nuestra trayectoria se sostiene en la confianza de instituciones de distintos sectores, lo que demuestra la capacidad de GMS para operar tanto en la exclusividad de un club privado como en la escala de un ente gubernamental.</p>
-        <h3 class="font-extrabold mb-4">Centros sociales y aliados gastronómicos</h3>
-        <ul id="aliados" class="space-y-5"></ul>
+      <div class="flex items-center gap-2.5">
+        <button type="button" data-open-brochure class="border border-forest/30 hover:border-forest text-forest text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full transition-colors cursor-pointer">
+          Ver Brochure
+        </button>
+        <a data-wa href="#" class="bg-forest hover:bg-leaf text-lime text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-colors">
+          WhatsApp
+        </a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<!-- 9. Compromiso público -->
-<section class="bg-cream py-20">
-  <div class="max-w-4xl mx-auto px-5 text-center">
-    <h2 class="title mb-8">Compromiso público</h2>
-    <p class="max-w-2xl mx-auto mb-12">Nuestra capacidad logística y transparencia operativa nos ha permitido servir con éxito a los entes más importantes del estado, garantizando suministros masivos con precisión.</p>
-    <div id="publico" class="grid sm:grid-cols-2 gap-10 text-left"></div>
-  </div>
-</section>
+  <main>
+    <!-- 1. Portada + Gran CTA al Brochure -->
+    <section id="inicio" class="pt-28 pb-20 md:pt-36 md:pb-28 bg-forest text-cream relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-leaf/40 border border-lime/25 text-lime text-xs font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+            <span>Maracaibo · Desde 2013</span>
+          </div>
 
-<!-- 10. Nuestro compromiso -->
-<section class="bg-sky py-20">
-  <div class="max-w-xl mx-auto px-5">
-    <div class="bg-night text-lime p-8 md:p-10 text-center">
-      <h2 class="title mb-8" style="font-size:clamp(2.2rem,7vw,3.5rem)">Nuestro compromiso</h2>
-      <p>Al elegirnos como tus proveedores, te sumas a nuestra cadena de valor responsable. Trabajamos con empaques biodegradables, priorizamos el comercio justo y apoyamos activamente iniciativas comunitarias locales.</p>
-    </div>
-  </div>
-</section>
+          <h1 class="title text-white">
+            Suministros corporativos con sello de calidad gastronómica
+          </h1>
 
-<!-- 11. Responsabilidad social -->
-<section class="bg-cream py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <h2 class="title mb-12">Responsabilidad y nutrición social</h2>
-    <div class="grid md:grid-cols-2 gap-10">
-      <div class="space-y-8 max-w-prose">
-        <p>Nos enorgullece ser el aliado logístico de organizaciones que cuidan de los sectores más vulnerables, donde la nutrición y la puntualidad son vitales.</p>
-        <div><h3 class="font-extrabold">Fundación Zuliana y Fundación de los Muchachos</h3>
-          <p>Aliados estratégicos en el desarrollo infantil, con suministro de alimentos de primera calidad.</p></div>
-        <div><h3 class="font-extrabold">Asociación de Hogares de Cuidados Diarios</h3>
-          <p>Suministro nutricional constante, bajo estándares globales de bienestar.</p></div>
-        <p>Este trabajo se sostiene en la puntualidad de entrega y el reporte de nutrición, garantizando impacto real en los sectores que más lo necesitan.</p>
+          <p class="text-cream/85 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Logística integral de abastecimiento, carnicería de alta gama, víveres, frutas, verduras y catering empresarial en el Zulia.
+          </p>
+
+          <!-- CTAs Principales -->
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <button type="button" data-open-brochure class="bg-lime hover:bg-white text-forest font-extrabold text-base px-7 py-4 rounded-full shadow-lg hover:shadow-xl transition-all flex items-center gap-3 cursor-pointer">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+              <span>Explorar Brochure de Servicios</span>
+            </button>
+
+            <a data-wa href="#" class="border border-lime/40 hover:border-lime text-lime font-semibold text-base px-6 py-4 rounded-full transition-colors">
+              Solicitar cotización →
+            </a>
+          </div>
+        </div>
+
+        <!-- Tarjeta visual con Logo completo en Verde Corporativo -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="bg-cream text-forest p-8 rounded-2xl shadow-2xl max-w-xs w-full text-center border-4 border-leaf/40">
+            <svg class="w-60 h-auto mx-auto mb-3 text-forest" viewBox="0 0 380 165" fill="currentColor" role="img" aria-label="GMS C.A. Gourmet Maracaibo Service">
+              <!-- Arco superior -->
+              <path d="M128 30 C165 6, 228 8, 262 32 C226 17, 172 17, 144 33 Z"/>
+              <!-- Siglas GMS -->
+              <text x="190" y="80" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="2" text-anchor="middle">GMS</text>
+              <!-- C.A -->
+              <text x="196" y="108" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="1.5" text-anchor="middle">C.A</text>
+              <!-- Arco inferior -->
+              <path d="M122 86 C138 118, 182 128, 224 116 C184 120, 150 109, 138 86 Z"/>
+              <!-- Razón Social inferior -->
+              <text x="190" y="148" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="14.5" letter-spacing="1.2" text-anchor="middle">GOURMET MARACAIBO SERVICE C.A</text>
+            </svg>
+            <hr class="my-4 border-forest/15">
+            <button type="button" data-open-brochure class="text-xs font-extrabold uppercase tracking-wider text-leaf hover:text-coral underline underline-offset-4 transition-colors cursor-pointer">
+              Abrir presentación corporativa (PDF)
+            </button>
+          </div>
+        </div>
+
       </div>
-      <div class="ph min-h-[24rem]" data-img="social">Foto: selección de tomates</div>
+    </section>
+
+    <!-- 2. Quiénes somos -->
+    <section id="nosotros" class="bg-lime py-20">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid md:grid-cols-12 gap-10 items-start">
+          <div class="md:col-span-5">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-leaf block mb-2">Nuestra esencia</span>
+            <h2 class="title">Quiénes somos</h2>
+          </div>
+
+          <div class="md:col-span-7 space-y-5 text-base sm:text-lg leading-relaxed">
+            <p>
+              <strong>GMS</strong> es una empresa zuliana fundada en 2013, especializada en logística integral de suministros corporativos.
+            </p>
+            <p>
+              Nuestro diferencial radica en combinar una operación eficiente con un <strong>profundo criterio gastronómico</strong>; esto nos permite ir más allá de la distribución tradicional para seleccionar y curar cada producto con la experticia de quien conoce a fondo la cocina y tiene altos estándares de calidad.
+            </p>
+
+            <!-- Pilares rápidos del brochure -->
+            <div class="pt-4 grid sm:grid-cols-3 gap-4 text-sm">
+              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
+                <strong class="block font-extrabold text-forest mb-1">Abastecimiento</strong>
+                <span>Carnicería, víveres, frutas y verduras frescas.</span>
+              </div>
+              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
+                <strong class="block font-extrabold text-forest mb-1">Catering</strong>
+                <span>Eventos corporativos y comedores industriales.</span>
+              </div>
+              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
+                <strong class="block font-extrabold text-forest mb-1">Multiescala</strong>
+                <span>Desde clubes privados hasta entes públicos.</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button type="button" data-open-brochure class="inline-flex items-center gap-2 font-extrabold text-forest underline decoration-coral decoration-2 underline-offset-4 hover:text-leaf cursor-pointer">
+                <span>Ver catálogo completo, experiencia y aliados en el Brochure</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Contacto Directo -->
+    <section id="contacto" class="bg-night text-cream py-20">
+      <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-start">
+        <div class="space-y-6">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-lime/70 block">Alianzas comerciales</span>
+          <h2 class="title text-lime">Hablemos de tu operación</h2>
+          <p class="text-cream/85 max-w-prose leading-relaxed">
+            Conectamos visiones estratégicas para ofrecer soluciones integrales en logística y suministros. Estamos abiertos a establecer acuerdos comerciales con empresas, clubes e instituciones que busquen un aliado confiable en abastecimiento.
+          </p>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a data-wa href="#" class="bg-lime hover:bg-white text-forest font-extrabold px-6 py-3.5 rounded-full transition-colors inline-flex items-center gap-2">
+              <span>Escribir por WhatsApp</span>
+            </a>
+            <a data-mail-btn href="#" class="border border-lime/40 hover:border-lime text-lime font-semibold px-6 py-3.5 rounded-full transition-colors">
+              Enviar correo
+            </a>
+          </div>
+        </div>
+
+        <address class="not-italic bg-forest/40 border border-lime/15 p-7 sm:p-8 rounded-2xl space-y-6">
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">WhatsApp Directo</h3>
+            <a data-wa data-phone class="text-xl font-bold text-white hover:text-lime underline underline-offset-4 transition-colors" href="#"></a>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">Correo Electrónico</h3>
+            <a data-mail class="text-lg font-semibold text-white hover:text-lime underline underline-offset-4 break-all transition-colors" href="#"></a>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">Sede Operativa</h3>
+            <a data-map class="text-base text-cream/90 hover:text-lime underline underline-offset-4 transition-colors block leading-snug" href="#" target="_blank" rel="noopener"></a>
+          </div>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-night border-t border-lime/10 text-lime/70 text-xs py-6 text-center px-5">
+    <p>© <span id="year"></span> Gourmet Maracaibo Service C.A. Todos los derechos reservados.</p>
+    <p class="mt-1">Desarrollado por <a href="https://mhenriquez.com" target="_blank" rel="noopener" class="underline hover:text-lime">mhenriquez.com</a></p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a data-wa href="#" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-40 bg-[#25D366] hover:scale-105 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl transition-transform">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.6.3.1.2.1.8-.1 1.4Z"/>
+    </svg>
+  </a>
+
+  <!-- MODAL DEL BROCHURE PDF -->
+  <div id="brochureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-night/85 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalBrochureTitle">
+    <div class="bg-cream text-forest w-full max-w-5xl h-[90dvh] rounded-2xl shadow-2xl border border-forest/20 flex flex-col overflow-hidden">
+      
+      <!-- Barra superior del Modal -->
+      <div class="px-4 sm:px-6 py-3.5 bg-forest text-cream flex items-center justify-between gap-4 shrink-0">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="bg-lime text-forest text-xs font-extrabold px-2.5 py-0.5 rounded uppercase">PDF</span>
+          <h2 id="modalBrochureTitle" class="font-bold text-sm sm:text-base truncate">Brochure Corporativo — GMS C.A.</h2>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="./assets/docs/gms-brochure.pdf" download="Brochure-GMS-2026.pdf" class="bg-lime hover:bg-white text-forest text-xs font-extrabold px-3.5 py-2 rounded-full transition-colors">
+            Descargar PDF
+          </a>
+          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="hidden sm:inline-block border border-cream/30 hover:border-cream text-cream text-xs font-semibold px-3 py-2 rounded-full transition-colors">
+            Abrir pestaña ↗
+          </a>
+          <button type="button" id="closeBrochureBtn" aria-label="Cerrar brochure" class="ml-1 w-9 h-9 rounded-full bg-cream/10 hover:bg-coral text-white flex items-center justify-center font-bold text-lg transition-colors cursor-pointer">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Visor del PDF -->
+      <div class="flex-1 bg-night/10 relative">
+        <iframe id="brochureFrame" title="Brochure de Servicios GMS C.A." class="w-full h-full border-0"></iframe>
+        
+        <div class="sm:hidden absolute bottom-4 inset-x-4 bg-cream/95 border border-forest/20 p-3 rounded-xl shadow-lg flex items-center justify-between gap-3 text-xs">
+          <span>¿No ves el documento en pantalla?</span>
+          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="bg-forest text-lime font-bold px-3 py-1.5 rounded-full shrink-0">
+            Ver PDF completo
+          </a>
+        </div>
+      </div>
+
     </div>
   </div>
-</section>
 
-<!-- 12. Por qué confiar -->
-<section class="bg-lime py-20">
-  <div class="max-w-6xl mx-auto px-5">
-    <div class="ph min-h-[16rem] mb-12" data-img="confiar">Foto: descarga de lechugas</div>
-    <div class="grid md:grid-cols-2 gap-10 items-end">
-      <h2 class="title">Por qué confiar en GMS</h2>
-      <div id="confianza" class="space-y-5"></div>
-    </div>
-  </div>
-</section>
+  <script>
+    /* ===== CONFIGURACIÓN CENTRAL ===== */
+    const CONTACT = {
+      phone: '584146326031',
+      phoneDisplay: '+58 414-6326031',
+      email: 'gourmetmcboservices@gmail.com',
+      address: 'Calle 64 entre Av. 4 Bella Vista y 8 Santa Rita, Casa #4-75. Tierra Negra, Maracaibo, Venezuela.',
+      waMessage: 'Hola GMS, revisé su brochure web y me gustaría recibir información sobre sus servicios de suministro.',
+      brochurePath: './assets/docs/gms-brochure.pdf'
+    };
 
-<!-- 13. Contacto -->
-<section id="contacto" class="bg-forest text-white py-20">
-  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12">
-    <div>
-      <p class="font-extrabold text-4xl mb-6">GMS <span class="font-light text-xl">C.A</span></p>
-      <p class="max-w-prose">Conectamos visiones estratégicas para ofrecer soluciones integrales en logística y suministros. Estamos abiertos a establecer acuerdos comerciales con empresas, clubes e instituciones que busquen un aliado confiable en abastecimiento.</p>
-    </div>
-    <address class="not-italic space-y-6">
-      <div><h3 class="font-extrabold">WhatsApp</h3><a data-wa data-phone class="underline" href="#"></a></div>
-      <div><h3 class="font-extrabold">E-mail</h3><a data-mail class="underline break-all" href="#"></a></div>
-      <div><h3 class="font-extrabold">Ubicación</h3>
-        <a data-map class="underline" href="#" target="_blank" rel="noopener"></a></div>
-      <a data-wa class="inline-block bg-lime text-forest font-semibold px-6 py-3 rounded-full" href="#">Escribir por WhatsApp</a>
-    </address>
-  </div>
-</section>
-</main>
+    /* ===== INYECCIÓN DE DATOS DE CONTACTO ===== */
+    const waUrl = `https://wa.me/${CONTACT.phone}?text=${encodeURIComponent(CONTACT.waMessage)}`;
+    document.querySelectorAll('[data-wa]').forEach(a => {
+      a.href = waUrl;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+    document.querySelectorAll('[data-phone]').forEach(a => a.textContent = CONTACT.phoneDisplay);
+    document.querySelectorAll('[data-mail]').forEach(a => {
+      a.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Solicitud de información - GMS C.A.')}`;
+      a.textContent = CONTACT.email;
+    });
+    document.querySelectorAll('[data-mail-btn]').forEach(a => {
+      a.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Solicitud de información - GMS C.A.')}`;
+    });
+    document.querySelectorAll('[data-map]').forEach(a => {
+      a.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.address)}`;
+      a.textContent = CONTACT.address;
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-<footer class="bg-night text-lime/80 text-sm py-6 text-center">© <span id="year"></span> Gourmet Maracaibo Service C.A. Todos los derechos reservados.
-  <p>Desarrollado por <a href="https://mhenriquez.com" target="_blank">mhenriquez.com</a></p>
-</footer>
+    /* ===== LÓGICA DEL MODAL BROCHURE ===== */
+    const modal = document.getElementById('brochureModal');
+    const frame = document.getElementById('brochureFrame');
+    const closeBtn = document.getElementById('closeBrochureBtn');
+    let pdfLoaded = false;
 
-<!-- WhatsApp flotante -->
-<a data-wa href="#" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.9 2.100c.1.200.1.400 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.8-1c.2-.3.400-.2.700-.1l2 .9c.3.100.5.200.6.300.1.200.1.800-.1 1.400Z"/></svg>
-</a>
+    function openBrochure() {
+      if (!pdfLoaded) {
+        frame.src = `${CONTACT.brochurePath}#view=FitH`;
+        pdfLoaded = true;
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
 
-<script>
-/* ===== DATOS (editar aquí) ===== */
-const CONTACT = {
-  phone: '584146326031',
-  phoneDisplay: '+58 414-6326031',
-  email: 'gourmetmcboservices@gmail.com',
-  address: 'Calle 64 entre Av. 4 Bella Vista y 8 Santa Rita, Casa #4-75. Tierra Negra, Maracaibo, Venezuela.',
-  waMessage: 'Hola GMS, me gustaría recibir información sobre sus servicios de suministro.'
-};
-const NAV = [['Nosotros','#nosotros'],['Servicios','#servicios'],['Catering','#catering'],['Contacto','#contacto']];
-const OBJETIVOS = [
-  ['Eficiencia logística','Entrega oportuna de víveres, cárnicos, vegetales y frutas, con tiempos optimizados para cada sector.'],
-  ['Calidad garantizada','Selección rigurosa de proveedores para asegurar higiene y frescura en cada rubro entregado.'],
-  ['Diversificación','Ampliación constante del servicio de catering y programas de alimentación personalizados.'],
-  ['Relaciones a largo plazo','Alianzas sólidas con nuestros clientes, basadas en transparencia y mejora continua.']
-];
-const CATALOGO = [
-  ['Carnicería de alta gama','Cortes nacionales e importados, con inspección de calidad y cadena de frío estricta.','Foto: corte de res'],
-  ['Víveres','Suministro mayorista de productos nacionales e importados, con marcas líderes garantizadas.','Foto: harina y azúcar'],
-  ['Catering','Alimentación preparada para eventos y comedores industriales.','Foto: bandejas de comida'],
-  ['Programas especiales','Bolsas de comida personalizadas para incentivos y bienestar laboral.','Foto: empaque de comida'],
-  ['Frutas y verduras','Selección fresca y diaria.','Foto: limones y tomates']
-];
-const CAPACIDADES = [
-  ['Logística integral de suministros','Gestión de flujo punta a punta para requerimientos empresariales complejos.'],
-  ['Distribución y abastecimiento','Red optimizada para garantizar puntualidad en cada entrega.'],
-  ['Curaduría y selección de productos gastronómicos','Experticia culinaria aplicada a la selección de materias primas de alta gama.'],
-  ['Gestión de inventarios y cadena de suministro','Control riguroso de stock y trazabilidad para maximizar la rentabilidad operativa.'],
-  ['Asesoría personalizada en suministros','Consultoría técnica adaptada a las necesidades de cada aliado comercial.'],
-  ['Capacidades a tu medida','Nuestras capacidades son personalizadas y nos ajustamos a ti y a tu empresa.']
-];
-const ALIADOS = [
-  ['Club Náutico de Maracaibo','Símbolo de experiencia y tradición.'],
-  ['Lago Maracaibo Club','(Históricamente conocido como Creole), manteniendo los más altos estándares de calidad.'],
-  ['Pizzería Napolitana','Donde nuestro criterio experto en insumos es clave para el sabor artesanal.']
-];
-const PUBLICO = [
-  ['Gobernación del Zulia','Transparencia logística y respuestas eficientes ante grandes volúmenes y exigencias del estado.'],
-  ['Lotería del Zulia','Gestión exitosa de suministros masivos y apoyo operativo con alta capacidad logística institucional.']
-];
-const CONFIANZA = [
-  ['Alcance multiescala:','capacidad para atender desde clubes privados hasta suministros gubernamentales masivos.'],
-  ['Respaldo real:','trayectoria avalada por instituciones reconocidas de la región, con transparencia y seriedad operativa.'],
-  ['Logística experta:','curaduría de productos y eficiencia integral, con experiencia local comprobada desde 2013.']
-];
+    function closeBrochure() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
 
-/* ===== LÓGICA ===== */
-const $ = (s) => document.querySelector(s);
-const fill = (sel, html) => { const el = $(sel); if (el) el.innerHTML = html; };
+    document.querySelectorAll('[data-open-brochure]').forEach(btn => {
+      btn.addEventListener('click', openBrochure);
+    });
 
-fill('#nav', NAV.map(([t, h]) => `<a class="hover:underline" href="${h}">${t}</a>`).join(''));
-fill('#objetivos', OBJETIVOS.map(([t, d]) => `<div><dt class="font-extrabold mb-1">${t}</dt><dd>${d}</dd></div>`).join(''));
-fill('#catalogo', CATALOGO.map(([t, d, p]) => `
-  <article class="bg-cream grid grid-rows-[auto_1fr]">
-    <div class="ph min-h-[11rem]" data-img="${t}">${p}</div>
-    <div class="p-6"><h3 class="font-extrabold text-lg mb-2">${t}</h3><p>${d}</p></div>
-  </article>`).join(''));
-fill('#capacidades', CAPACIDADES.map(([t, d]) => `
-  <article class="bg-lime text-forest p-6 flex flex-col gap-4 justify-between min-h-[11rem]">
-    <p>${d}</p><h3 class="font-extrabold text-lg leading-tight">${t}</h3>
-  </article>`).join(''));
-fill('#aliados', ALIADOS.map(([t, d]) => `<li><strong>${t}.</strong><br>${d}</li>`).join(''));
-fill('#publico', PUBLICO.map(([t, d]) => `<div><h3 class="font-extrabold mb-2">${t}</h3><p>${d}</p></div>`).join(''));
-fill('#confianza', CONFIANZA.map(([t, d]) => `<p><strong>${t}</strong> ${d}</p>`).join(''));
+    closeBtn.addEventListener('click', closeBrochure);
 
-const waUrl = `https://wa.me/${CONTACT.phone}?text=${encodeURIComponent(CONTACT.waMessage)}`;
-document.querySelectorAll('[data-wa]').forEach(a => { a.href = waUrl; a.target = '_blank'; a.rel = 'noopener'; });
-document.querySelectorAll('[data-phone]').forEach(a => a.textContent = CONTACT.phoneDisplay);
-document.querySelectorAll('[data-mail]').forEach(a => { a.href = `mailto:${CONTACT.email}`; a.textContent = CONTACT.email; });
-document.querySelectorAll('[data-map]').forEach(a => {
-  a.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.address)}`;
-  a.textContent = CONTACT.address;
-});
-$('#year').textContent = new Date().getFullYear();
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeBrochure();
+    });
 
-/* Imágenes: cuando tengas los archivos, agrega en IMAGES la ruta por clave data-img.
-   Ej.: IMAGES['portada'] = { src: 'img/portada.webp', alt: 'Tomates frescos en cajas' } */
-const IMAGES = {};
-document.querySelectorAll('[data-img]').forEach(el => {
-  const i = IMAGES[el.dataset.img];
-  if (i) el.innerHTML = `<img src="${i.src}" alt="${i.alt}" loading="lazy">`;
-});
-</script>
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeBrochure();
+      }
+    });
+  </script>
 </body>
 </html>

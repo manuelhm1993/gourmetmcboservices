@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#2D4A27" />
+  <path d="M14 20c10-8 26-8 36 0" stroke="#F0F2B6" stroke-width="3" fill="none" stroke-linecap="round" />
+  <text x="32" y="38" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#F0F2B6" text-anchor="middle">GMS</text>
+  <path d="M16 46c10 7 22 7 32 0" stroke="#F0F2B6" stroke-width="2.5" fill="none" stroke-linecap="round" />
+</svg>
