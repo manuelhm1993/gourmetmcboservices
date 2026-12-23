@@ -17,26 +17,25 @@
   <meta property="og:description" content="Suministros corporativos con sello de calidad gastronómica en Maracaibo, Zulia. Consulta nuestro Brochure de Servicios.">
   <meta property="og:image" content="https://gourmetmcboservices.com/assets/img/logo.jpeg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#2D4A27">
+  <meta name="theme-color" content="#012442">
 
   <!-- Tipografía y Tailwind -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { sans: ['Manrope', 'Helvetica Neue', 'Arial', 'sans-serif'] },
+          fontFamily: { sans: ['Montserrat', 'Helvetica Neue', 'Arial', 'sans-serif'] },
           colors: {
-            forest: '#2D4A27',
-            leaf: '#4D7745',
-            lime: '#F0F2B6',
-            sky: '#A0C8FF',
-            coral: '#F26E43',
-            cream: '#F8F5F0',
-            night: '#232B22'
+            navy: '#012442',   /* azul del logo */
+            royal: '#1E5AA8',
+            mist: '#E4ECF6',
+            sky: '#B9D3EF',
+            paper: '#F6F9FC',
+            ink: '#011829'
           }
         }
       }
@@ -49,54 +48,47 @@
       text-transform: uppercase;
       line-height: 0.96;
       letter-spacing: -0.02em;
-      font-size: clamp(2.2rem, 6.5vw, 4.5rem);
+      font-size: clamp(1.9rem, 6vw, 4.25rem);
     }
-    :focus-visible { outline: 3px solid #F26E43; outline-offset: 3px; }
+    :focus-visible { outline: 3px solid #1E5AA8; outline-offset: 3px; box-shadow: 0 0 0 6px rgba(255,255,255,.85); }
+    dialog::backdrop { background: rgba(1,24,41,.8); }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
-<body class="font-sans text-forest bg-cream antialiased selection:bg-lime selection:text-forest">
+<body class="font-sans text-navy bg-paper antialiased selection:bg-mist selection:text-navy">
 
-  <!-- Cabecera (Solo Logo, sin texto redundante) -->
-  <header class="fixed top-0 inset-x-0 z-40 bg-cream/95 backdrop-blur border-b border-forest/15">
+  <!-- Cabecera: logo + WhatsApp -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-paper/95 backdrop-blur border-b border-navy/15">
     <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
-      <a href="#inicio" class="inline-flex items-center py-1 group" aria-label="GMS C.A., ir al inicio">
-        <!-- Logo GMS Vectorial en Verde Corporativo (#2D4A27) -->
-        <svg class="h-11 w-auto text-forest group-hover:text-leaf transition-colors" viewBox="0 0 320 135" fill="currentColor" aria-hidden="true">
-          <!-- Arco superior estilo swoosh -->
-          <path d="M98 28 C135 4, 198 6, 232 30 C196 15, 142 15, 114 31 Z"/>
-          <!-- Siglas GMS -->
-          <text x="160" y="78" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="2" text-anchor="middle">GMS</text>
-          <!-- C.A -->
-          <text x="166" y="106" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="1.5" text-anchor="middle">C.A</text>
-          <!-- Arco inferior estilo swoosh -->
-          <path d="M92 84 C108 116, 152 126, 194 114 C154 118, 120 107, 108 84 Z"/>
-        </svg>
+      <a href="#inicio" class="inline-flex items-center py-1" aria-label="GMS C.A., ir al inicio">
+        <img src="./assets/img/logo.webp" alt="GMS C.A. Gourmet Maracaibo Service" width="780" height="470" class="h-11 w-auto">
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold" aria-label="Principal">
-        <a href="#nosotros" class="hover:text-leaf transition-colors">Quiénes somos</a>
-        <a href="#contacto" class="hover:text-leaf transition-colors">Contacto</a>
+        <a href="#nosotros" class="hover:text-royal transition-colors">Quiénes somos</a>
+        <a href="#contacto" class="hover:text-royal transition-colors">Contacto</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <button type="button" data-open-brochure class="border border-forest/30 hover:border-forest text-forest text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full transition-colors cursor-pointer">
-          Ver Brochure
-        </button>
-        <a data-wa href="#" class="bg-forest hover:bg-leaf text-lime text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-colors">
-          WhatsApp
-        </a>
-      </div>
+      <a data-wa href="#" class="bg-navy hover:bg-royal text-mist text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-colors">
+        WhatsApp
+      </a>
     </div>
   </header>
 
   <main>
-    <!-- 1. Portada + Gran CTA al Brochure -->
-    <section id="inicio" class="pt-28 pb-20 md:pt-36 md:pb-28 bg-forest text-cream relative overflow-hidden">
+    <!-- 1. Portada: logo a la izquierda, mensaje a la derecha -->
+    <section id="inicio" class="pt-28 pb-20 md:pt-36 md:pb-28 bg-navy text-paper relative overflow-hidden">
       <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center">
-        
-        <div class="lg:col-span-8 space-y-6">
-          <div class="inline-flex items-center gap-2 bg-leaf/40 border border-lime/25 text-lime text-xs font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+
+        <!-- Tarjeta solo con el logo -->
+        <div class="order-2 lg:order-1 lg:col-span-4 flex justify-center lg:justify-start">
+          <div class="bg-paper p-8 rounded-2xl shadow-2xl max-w-xs w-full border-4 border-royal/40">
+            <img src="./assets/img/logo.webp" alt="GMS C.A. Gourmet Maracaibo Service" width="780" height="470" class="w-full h-auto">
+          </div>
+        </div>
+
+        <div class="order-1 lg:order-2 lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-royal/40 border border-mist/25 text-mist text-xs font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
             <span>Maracaibo · Desde 2013</span>
           </div>
 
@@ -104,44 +96,21 @@
             Suministros corporativos con sello de calidad gastronómica
           </h1>
 
-          <p class="text-cream/85 text-base sm:text-lg max-w-2xl leading-relaxed">
+          <p class="text-paper/85 text-base sm:text-lg max-w-2xl leading-relaxed">
             Logística integral de abastecimiento, carnicería de alta gama, víveres, frutas, verduras y catering empresarial en el Zulia.
           </p>
 
-          <!-- CTAs Principales -->
           <div class="pt-2 flex flex-wrap items-center gap-4">
-            <button type="button" data-open-brochure class="bg-lime hover:bg-white text-forest font-extrabold text-base px-7 py-4 rounded-full shadow-lg hover:shadow-xl transition-all flex items-center gap-3 cursor-pointer">
+            <button type="button" data-open-brochure class="bg-mist hover:bg-white text-navy font-extrabold text-base px-7 py-4 rounded-full shadow-lg hover:shadow-xl transition-all flex items-center gap-3 cursor-pointer">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
               </svg>
               <span>Explorar Brochure de Servicios</span>
             </button>
 
-            <a data-wa href="#" class="border border-lime/40 hover:border-lime text-lime font-semibold text-base px-6 py-4 rounded-full transition-colors">
+            <a data-wa href="#" class="border border-mist/40 hover:border-mist text-mist font-semibold text-base px-6 py-4 rounded-full transition-colors">
               Solicitar cotización →
             </a>
-          </div>
-        </div>
-
-        <!-- Tarjeta visual con Logo completo en Verde Corporativo -->
-        <div class="lg:col-span-4 flex justify-center lg:justify-end">
-          <div class="bg-cream text-forest p-8 rounded-2xl shadow-2xl max-w-xs w-full text-center border-4 border-leaf/40">
-            <svg class="w-60 h-auto mx-auto mb-3 text-forest" viewBox="0 0 380 165" fill="currentColor" role="img" aria-label="GMS C.A. Gourmet Maracaibo Service">
-              <!-- Arco superior -->
-              <path d="M128 30 C165 6, 228 8, 262 32 C226 17, 172 17, 144 33 Z"/>
-              <!-- Siglas GMS -->
-              <text x="190" y="80" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="2" text-anchor="middle">GMS</text>
-              <!-- C.A -->
-              <text x="196" y="108" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="1.5" text-anchor="middle">C.A</text>
-              <!-- Arco inferior -->
-              <path d="M122 86 C138 118, 182 128, 224 116 C184 120, 150 109, 138 86 Z"/>
-              <!-- Razón Social inferior -->
-              <text x="190" y="148" font-family="'Manrope', Arial, sans-serif" font-weight="800" font-size="14.5" letter-spacing="1.2" text-anchor="middle">GOURMET MARACAIBO SERVICE C.A</text>
-            </svg>
-            <hr class="my-4 border-forest/15">
-            <button type="button" data-open-brochure class="text-xs font-extrabold uppercase tracking-wider text-leaf hover:text-coral underline underline-offset-4 transition-colors cursor-pointer">
-              Abrir presentación corporativa (PDF)
-            </button>
           </div>
         </div>
 
@@ -149,11 +118,11 @@
     </section>
 
     <!-- 2. Quiénes somos -->
-    <section id="nosotros" class="bg-lime py-20">
+    <section id="nosotros" class="bg-mist py-20">
       <div class="max-w-6xl mx-auto px-5">
         <div class="grid md:grid-cols-12 gap-10 items-start">
           <div class="md:col-span-5">
-            <span class="text-xs font-extrabold uppercase tracking-widest text-leaf block mb-2">Nuestra esencia</span>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-royal block mb-2">Nuestra esencia</span>
             <h2 class="title">Quiénes somos</h2>
           </div>
 
@@ -162,27 +131,31 @@
               <strong>GMS</strong> es una empresa zuliana fundada en 2013, especializada en logística integral de suministros corporativos.
             </p>
             <p>
-              Nuestro diferencial radica en combinar una operación eficiente con un <strong>profundo criterio gastronómico</strong>; esto nos permite ir más allá de la distribución tradicional para seleccionar y curar cada producto con la experticia de quien conoce a fondo la cocina y tiene altos estándares de calidad.
+              Nuestra diferencia está en unir una operación eficiente con un <strong>profundo criterio gastronómico</strong>. Más de una década de <strong>experiencia</strong> y la <strong>experticia</strong> culinaria de nuestro equipo nos permiten ir más allá de la distribución tradicional: seleccionamos y curamos cada producto bajo altos estándares de calidad.
             </p>
 
-            <!-- Pilares rápidos del brochure -->
+            <!-- Pilares -->
             <div class="pt-4 grid sm:grid-cols-3 gap-4 text-sm">
-              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
-                <strong class="block font-extrabold text-forest mb-1">Abastecimiento</strong>
+              <div class="bg-paper/85 p-4 rounded-xl border border-navy/10">
+                <strong class="block font-extrabold text-navy mb-1">Abastecimiento</strong>
                 <span>Carnicería, víveres, frutas y verduras frescas.</span>
               </div>
-              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
-                <strong class="block font-extrabold text-forest mb-1">Catering</strong>
-                <span>Eventos corporativos y comedores industriales.</span>
-              </div>
-              <div class="bg-cream/85 p-4 rounded-xl border border-forest/10">
-                <strong class="block font-extrabold text-forest mb-1">Multiescala</strong>
-                <span>Desde clubes privados hasta entes públicos.</span>
+
+              <!-- Catering destacado: abre modal informativo -->
+              <button type="button" data-open-catering aria-haspopup="dialog" class="text-left bg-navy text-paper p-4 rounded-xl shadow-lg hover:bg-royal transition-colors cursor-pointer">
+                <strong class="block font-extrabold text-white mb-1">Catering</strong>
+                <span class="block">Eventos corporativos y comedores industriales.</span>
+                <span class="block mt-3 font-extrabold text-mist">¿Qué incluye? →</span>
+              </button>
+
+              <div class="bg-paper/85 p-4 rounded-xl border border-navy/10">
+                <strong class="block font-extrabold text-navy mb-1">Alianzas</strong>
+                <span>Clubes privados, instituciones y entes públicos confían en nuestra operación.</span>
               </div>
             </div>
 
             <div class="pt-2">
-              <button type="button" data-open-brochure class="inline-flex items-center gap-2 font-extrabold text-forest underline decoration-coral decoration-2 underline-offset-4 hover:text-leaf cursor-pointer">
+              <button type="button" data-open-brochure class="inline-flex items-center gap-2 font-extrabold text-navy underline decoration-royal decoration-2 underline-offset-4 hover:text-royal cursor-pointer">
                 <span>Ver catálogo completo, experiencia y aliados en el Brochure</span>
                 <span aria-hidden="true">↗</span>
               </button>
@@ -193,48 +166,48 @@
     </section>
 
     <!-- 3. Contacto Directo -->
-    <section id="contacto" class="bg-night text-cream py-20">
+    <section id="contacto" class="bg-ink text-paper py-20">
       <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-start">
         <div class="space-y-6">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-lime/70 block">Alianzas comerciales</span>
-          <h2 class="title text-lime">Hablemos de tu operación</h2>
-          <p class="text-cream/85 max-w-prose leading-relaxed">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-mist/70 block">Alianzas comerciales</span>
+          <h2 class="title text-mist">Hablemos de tu operación</h2>
+          <p class="text-paper/85 max-w-prose leading-relaxed">
             Conectamos visiones estratégicas para ofrecer soluciones integrales en logística y suministros. Estamos abiertos a establecer acuerdos comerciales con empresas, clubes e instituciones que busquen un aliado confiable en abastecimiento.
           </p>
 
           <div class="pt-2 flex flex-wrap gap-3">
-            <a data-wa href="#" class="bg-lime hover:bg-white text-forest font-extrabold px-6 py-3.5 rounded-full transition-colors inline-flex items-center gap-2">
+            <a data-wa href="#" class="bg-mist hover:bg-white text-navy font-extrabold px-6 py-3.5 rounded-full transition-colors inline-flex items-center gap-2">
               <span>Escribir por WhatsApp</span>
             </a>
-            <a data-mail-btn href="#" class="border border-lime/40 hover:border-lime text-lime font-semibold px-6 py-3.5 rounded-full transition-colors">
+            <a data-mail-btn href="#" class="border border-mist/40 hover:border-mist text-mist font-semibold px-6 py-3.5 rounded-full transition-colors">
               Enviar correo
             </a>
           </div>
         </div>
 
-        <address class="not-italic bg-forest/40 border border-lime/15 p-7 sm:p-8 rounded-2xl space-y-6">
+        <address class="not-italic bg-navy/40 border border-mist/15 p-7 sm:p-8 rounded-2xl space-y-6">
           <div>
-            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">WhatsApp Directo</h3>
-            <a data-wa data-phone class="text-xl font-bold text-white hover:text-lime underline underline-offset-4 transition-colors" href="#"></a>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-mist/70 mb-1">WhatsApp Directo</h3>
+            <ul id="telefonos" class="space-y-1"></ul>
           </div>
 
           <div>
-            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">Correo Electrónico</h3>
-            <a data-mail class="text-lg font-semibold text-white hover:text-lime underline underline-offset-4 break-all transition-colors" href="#"></a>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-mist/70 mb-1">Correo Electrónico</h3>
+            <a data-mail class="text-lg font-semibold text-white hover:text-mist underline underline-offset-4 break-all transition-colors" href="#"></a>
           </div>
 
           <div>
-            <h3 class="text-xs font-extrabold uppercase tracking-widest text-lime/70 mb-1">Sede Operativa</h3>
-            <a data-map class="text-base text-cream/90 hover:text-lime underline underline-offset-4 transition-colors block leading-snug" href="#" target="_blank" rel="noopener"></a>
+            <h3 class="text-xs font-extrabold uppercase tracking-widest text-mist/70 mb-1">Sede Operativa</h3>
+            <a data-map class="text-base text-paper/90 hover:text-mist underline underline-offset-4 transition-colors block leading-snug" href="#" target="_blank" rel="noopener"></a>
           </div>
         </address>
       </div>
     </section>
   </main>
 
-  <footer class="bg-night border-t border-lime/10 text-lime/70 text-xs py-6 text-center px-5">
+  <footer class="bg-ink border-t border-mist/10 text-mist/70 text-xs py-6 text-center px-5">
     <p>© <span id="year"></span> Gourmet Maracaibo Service C.A. Todos los derechos reservados.</p>
-    <p class="mt-1">Desarrollado por <a href="https://mhenriquez.com" target="_blank" rel="noopener" class="underline hover:text-lime">mhenriquez.com</a></p>
+    <p class="mt-1">Desarrollado por <a href="https://mhenriquez.com" target="_blank" rel="noopener" class="underline hover:text-mist">mhenriquez.com</a></p>
   </footer>
 
   <!-- Botón flotante de WhatsApp -->
@@ -244,37 +217,51 @@
     </svg>
   </a>
 
-  <!-- MODAL DEL BROCHURE PDF -->
-  <div id="brochureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-night/85 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalBrochureTitle">
-    <div class="bg-cream text-forest w-full max-w-5xl h-[90dvh] rounded-2xl shadow-2xl border border-forest/20 flex flex-col overflow-hidden">
-      
-      <!-- Barra superior del Modal -->
-      <div class="px-4 sm:px-6 py-3.5 bg-forest text-cream flex items-center justify-between gap-4 shrink-0">
+  <!-- MODAL DE CATERING -->
+  <dialog id="cateringModal" aria-labelledby="cateringTitle" class="m-auto p-0 rounded-2xl w-[calc(100%-2.5rem)] max-w-lg bg-paper text-navy">
+    <div class="p-7 md:p-9">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <h2 id="cateringTitle" class="text-2xl font-extrabold leading-tight">Catering para empresas</h2>
+        <button type="button" data-close-catering aria-label="Cerrar" class="text-3xl leading-none px-2 -mt-1 cursor-pointer">&times;</button>
+      </div>
+      <p class="mb-5">Es el servicio de alimentación preparada que llevamos a su empresa, evento o comedor industrial. Usted define la necesidad y nosotros nos encargamos del resto.</p>
+      <h3 class="font-extrabold mb-2">Qué incluye</h3>
+      <ul class="list-disc pl-5 mb-5 space-y-1"><li>Compra de alimentos</li><li>Elaboración de las comidas</li><li>Entrega en sitio</li></ul>
+      <h3 class="font-extrabold mb-2">Para quién</h3>
+      <ul class="list-disc pl-5 mb-7 space-y-1"><li>Empresas</li><li>Eventos corporativos</li><li>Comedores industriales</li></ul>
+      <a data-wa href="#" class="inline-block bg-navy hover:bg-royal text-mist font-semibold px-6 py-3 rounded-full transition-colors">Consultar por catering</a>
+    </div>
+  </dialog>
+
+  <!-- MODAL DEL BROCHURE PDF (sin cambios de comportamiento) -->
+  <div id="brochureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/85 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalBrochureTitle">
+    <div class="bg-paper text-navy w-full max-w-5xl h-[90dvh] rounded-2xl shadow-2xl border border-navy/20 flex flex-col overflow-hidden">
+
+      <div class="px-4 sm:px-6 py-3.5 bg-navy text-paper flex items-center justify-between gap-4 shrink-0">
         <div class="flex items-center gap-3 min-w-0">
-          <span class="bg-lime text-forest text-xs font-extrabold px-2.5 py-0.5 rounded uppercase">PDF</span>
+          <span class="bg-mist text-navy text-xs font-extrabold px-2.5 py-0.5 rounded uppercase">PDF</span>
           <h2 id="modalBrochureTitle" class="font-bold text-sm sm:text-base truncate">Brochure Corporativo — GMS C.A.</h2>
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
-          <a href="./assets/docs/gms-brochure.pdf" download="Brochure-GMS-2026.pdf" class="bg-lime hover:bg-white text-forest text-xs font-extrabold px-3.5 py-2 rounded-full transition-colors">
+          <a href="./assets/docs/gms-brochure.pdf" download="Brochure-GMS-2026.pdf" class="bg-mist hover:bg-white text-navy text-xs font-extrabold px-3.5 py-2 rounded-full transition-colors">
             Descargar PDF
           </a>
-          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="hidden sm:inline-block border border-cream/30 hover:border-cream text-cream text-xs font-semibold px-3 py-2 rounded-full transition-colors">
+          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="hidden sm:inline-block border border-paper/30 hover:border-paper text-paper text-xs font-semibold px-3 py-2 rounded-full transition-colors">
             Abrir pestaña ↗
           </a>
-          <button type="button" id="closeBrochureBtn" aria-label="Cerrar brochure" class="ml-1 w-9 h-9 rounded-full bg-cream/10 hover:bg-coral text-white flex items-center justify-center font-bold text-lg transition-colors cursor-pointer">
+          <button type="button" id="closeBrochureBtn" aria-label="Cerrar brochure" class="ml-1 w-9 h-9 rounded-full bg-paper/10 hover:bg-royal text-white flex items-center justify-center font-bold text-lg transition-colors cursor-pointer">
             ✕
           </button>
         </div>
       </div>
 
-      <!-- Visor del PDF -->
-      <div class="flex-1 bg-night/10 relative">
+      <div class="flex-1 bg-ink/10 relative">
         <iframe id="brochureFrame" title="Brochure de Servicios GMS C.A." class="w-full h-full border-0"></iframe>
-        
-        <div class="sm:hidden absolute bottom-4 inset-x-4 bg-cream/95 border border-forest/20 p-3 rounded-xl shadow-lg flex items-center justify-between gap-3 text-xs">
+
+        <div class="sm:hidden absolute bottom-4 inset-x-4 bg-paper/95 border border-navy/20 p-3 rounded-xl shadow-lg flex items-center justify-between gap-3 text-xs">
           <span>¿No ves el documento en pantalla?</span>
-          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="bg-forest text-lime font-bold px-3 py-1.5 rounded-full shrink-0">
+          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="bg-navy text-mist font-bold px-3 py-1.5 rounded-full shrink-0">
             Ver PDF completo
           </a>
         </div>
@@ -286,8 +273,11 @@
   <script>
     /* ===== CONFIGURACIÓN CENTRAL ===== */
     const CONTACT = {
-      phone: '584146326031',
-      phoneDisplay: '+58 414-6326031',
+      phone: '584146326031', // número de todos los CTA
+      phones: [
+        { number: '584146326031', display: '+58 414-6326031' },
+        { number: '584146308253', display: '+58 414-6308253' }
+      ],
       email: 'gourmetmcboservices@gmail.com',
       address: 'Calle 64 entre Av. 4 Bella Vista y 8 Santa Rita, Casa #4-75. Tierra Negra, Maracaibo, Venezuela.',
       waMessage: 'Hola GMS, revisé su brochure web y me gustaría recibir información sobre sus servicios de suministro.',
@@ -301,21 +291,19 @@
       a.target = '_blank';
       a.rel = 'noopener';
     });
-    document.querySelectorAll('[data-phone]').forEach(a => a.textContent = CONTACT.phoneDisplay);
-    document.querySelectorAll('[data-mail]').forEach(a => {
-      a.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Solicitud de información - GMS C.A.')}`;
-      a.textContent = CONTACT.email;
-    });
-    document.querySelectorAll('[data-mail-btn]').forEach(a => {
-      a.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Solicitud de información - GMS C.A.')}`;
-    });
+    document.getElementById('telefonos').innerHTML = CONTACT.phones.map(t =>
+      `<li><a class="text-xl font-bold text-white hover:text-mist underline underline-offset-4 transition-colors" target="_blank" rel="noopener" href="https://wa.me/${t.number}">${t.display}</a></li>`
+    ).join('');
+    const mailHref = `mailto:${CONTACT.email}?subject=${encodeURIComponent('Solicitud de información - GMS C.A.')}`;
+    document.querySelectorAll('[data-mail]').forEach(a => { a.href = mailHref; a.textContent = CONTACT.email; });
+    document.querySelectorAll('[data-mail-btn]').forEach(a => { a.href = mailHref; });
     document.querySelectorAll('[data-map]').forEach(a => {
       a.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.address)}`;
       a.textContent = CONTACT.address;
     });
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    /* ===== LÓGICA DEL MODAL BROCHURE ===== */
+    /* ===== MODAL BROCHURE ===== */
     const modal = document.getElementById('brochureModal');
     const frame = document.getElementById('brochureFrame');
     const closeBtn = document.getElementById('closeBrochureBtn');
@@ -338,21 +326,22 @@
       document.body.style.overflow = '';
     }
 
-    document.querySelectorAll('[data-open-brochure]').forEach(btn => {
-      btn.addEventListener('click', openBrochure);
-    });
-
+    document.querySelectorAll('[data-open-brochure]').forEach(btn => btn.addEventListener('click', openBrochure));
     closeBtn.addEventListener('click', closeBrochure);
-
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeBrochure();
-    });
-
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeBrochure(); });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-        closeBrochure();
-      }
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeBrochure();
     });
+
+    /* ===== MODAL CATERING (<dialog> nativo: Esc y foco gestionados por el navegador) ===== */
+    const cateringModal = document.getElementById('cateringModal');
+    document.querySelectorAll('[data-open-catering]').forEach(btn => btn.addEventListener('click', () => {
+      cateringModal.showModal();
+      document.documentElement.classList.add('overflow-hidden');
+    }));
+    document.querySelector('[data-close-catering]').addEventListener('click', () => cateringModal.close());
+    cateringModal.addEventListener('click', (e) => { if (e.target === cateringModal) cateringModal.close(); });
+    cateringModal.addEventListener('close', () => document.documentElement.classList.remove('overflow-hidden'));
   </script>
 </body>
 </html>
