@@ -18,6 +18,7 @@
   <meta property="og:image" content="https://gourmetmcboservices.com/assets/img/logo.jpeg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#012442">
+  <script>try{var t=localStorage.getItem('gms-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 
   <!-- Tipografía y Tailwind -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,6 +27,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
+      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: { sans: ['Montserrat', 'Helvetica Neue', 'Arial', 'sans-serif'] },
@@ -35,7 +37,12 @@
             mist: '#E4ECF6',
             sky: '#B9D3EF',
             paper: '#F6F9FC',
-            ink: '#011829'
+            ink: '#011829',
+            /* Tokens semánticos: cambian con el modo claro/oscuro (ver :root y .dark) */
+            surface: 'rgb(var(--bg) / <alpha-value>)',
+            surface2: 'rgb(var(--bg2) / <alpha-value>)',
+            fg: 'rgb(var(--fg) / <alpha-value>)',
+            accent: 'rgb(var(--accent) / <alpha-value>)'
           }
         }
       }
@@ -50,28 +57,39 @@
       letter-spacing: -0.02em;
       font-size: clamp(1.9rem, 6vw, 4.25rem);
     }
-    :focus-visible { outline: 3px solid #1E5AA8; outline-offset: 3px; box-shadow: 0 0 0 6px rgba(255,255,255,.85); }
+    :root { --bg: 246 249 252; --bg2: 228 236 246; --fg: 1 36 66; --accent: 30 90 168; }
+    .dark { --bg: 8 18 31; --bg2: 15 39 64; --fg: 228 236 246; --accent: 134 180 235; color-scheme: dark; }
+    .dark .logo-adaptive { filter: brightness(0) invert(1); }
+    :focus-visible { outline: 3px solid rgb(var(--accent)); outline-offset: 3px; box-shadow: 0 0 0 6px rgb(var(--bg) / .85); }
     dialog::backdrop { background: rgba(1,24,41,.8); }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
-<body class="font-sans text-navy bg-paper antialiased selection:bg-mist selection:text-navy">
+<body class="font-sans text-fg bg-surface antialiased selection:bg-surface2 selection:text-fg">
 
   <!-- Cabecera: logo + WhatsApp -->
-  <header class="fixed top-0 inset-x-0 z-40 bg-paper/95 backdrop-blur border-b border-navy/15">
+  <header class="fixed top-0 inset-x-0 z-40 bg-surface/95 backdrop-blur border-b border-fg/15">
     <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
       <a href="#inicio" class="inline-flex items-center py-1" aria-label="GMS C.A., ir al inicio">
-        <img src="./assets/img/logo.webp" alt="GMS C.A. Gourmet Maracaibo Service" width="780" height="470" class="h-11 w-auto">
+        <img src="./assets/img/logo.webp" alt="GMS C.A. Gourmet Maracaibo Service" width="780" height="470" class="logo-adaptive h-11 w-auto">
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold" aria-label="Principal">
-        <a href="#nosotros" class="hover:text-royal transition-colors">Quiénes somos</a>
-        <a href="#contacto" class="hover:text-royal transition-colors">Contacto</a>
+        <a href="#nosotros" class="hover:text-accent transition-colors">Quiénes somos</a>
+        <a href="#contacto" class="hover:text-accent transition-colors">Contacto</a>
       </nav>
 
-      <a data-wa href="#" class="bg-navy hover:bg-royal text-mist text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-colors">
-        WhatsApp
-      </a>
+      <div class="flex items-center gap-2.5">
+        <!-- Interruptor de modo oscuro -->
+        <button type="button" id="themeToggle" role="switch" aria-checked="false" aria-label="Modo oscuro" class="w-10 h-10 rounded-full border border-fg/30 hover:border-fg text-fg flex items-center justify-center transition-colors cursor-pointer">
+          <svg class="w-5 h-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+
+        <a data-wa href="#" class="bg-fg hover:bg-accent text-surface text-xs sm:text-sm font-semibold px-4 py-2 rounded-full transition-colors">
+          WhatsApp
+        </a>
+      </div>
     </div>
   </header>
 
@@ -118,11 +136,11 @@
     </section>
 
     <!-- 2. Quiénes somos -->
-    <section id="nosotros" class="bg-mist py-20">
+    <section id="nosotros" class="bg-surface2 py-20">
       <div class="max-w-6xl mx-auto px-5">
         <div class="grid md:grid-cols-12 gap-10 items-start">
           <div class="md:col-span-5">
-            <span class="text-xs font-extrabold uppercase tracking-widest text-royal block mb-2">Nuestra esencia</span>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-accent block mb-2">Nuestra esencia</span>
             <h2 class="title">Quiénes somos</h2>
           </div>
 
@@ -136,26 +154,26 @@
 
             <!-- Pilares -->
             <div class="pt-4 grid sm:grid-cols-3 gap-4 text-sm">
-              <div class="bg-paper/85 p-4 rounded-xl border border-navy/10">
-                <strong class="block font-extrabold text-navy mb-1">Abastecimiento</strong>
+              <div class="bg-surface/85 p-4 rounded-xl border border-fg/10">
+                <strong class="block font-extrabold text-fg mb-1">Abastecimiento</strong>
                 <span>Carnicería, víveres, frutas y verduras frescas.</span>
               </div>
 
               <!-- Catering destacado: abre modal informativo -->
-              <button type="button" data-open-catering aria-haspopup="dialog" class="text-left bg-navy text-paper p-4 rounded-xl shadow-lg hover:bg-royal transition-colors cursor-pointer">
-                <strong class="block font-extrabold text-white mb-1">Catering</strong>
+              <button type="button" data-open-catering aria-haspopup="dialog" class="text-left bg-fg text-surface p-4 rounded-xl shadow-lg hover:bg-accent transition-colors cursor-pointer">
+                <strong class="block font-extrabold mb-1">Catering</strong>
                 <span class="block">Eventos corporativos y comedores industriales.</span>
-                <span class="block mt-3 font-extrabold text-mist">¿Qué incluye? →</span>
+                <span class="block mt-3 font-extrabold">¿Qué incluye? →</span>
               </button>
 
-              <div class="bg-paper/85 p-4 rounded-xl border border-navy/10">
-                <strong class="block font-extrabold text-navy mb-1">Alianzas</strong>
+              <div class="bg-surface/85 p-4 rounded-xl border border-fg/10">
+                <strong class="block font-extrabold text-fg mb-1">Alianzas</strong>
                 <span>Clubes privados, instituciones y entes públicos confían en nuestra operación.</span>
               </div>
             </div>
 
             <div class="pt-2">
-              <button type="button" data-open-brochure class="inline-flex items-center gap-2 font-extrabold text-navy underline decoration-royal decoration-2 underline-offset-4 hover:text-royal cursor-pointer">
+              <button type="button" data-open-brochure class="inline-flex items-center gap-2 font-extrabold text-fg underline decoration-accent decoration-2 underline-offset-4 hover:text-accent cursor-pointer">
                 <span>Ver catálogo completo, experiencia y aliados en el Brochure</span>
                 <span aria-hidden="true">↗</span>
               </button>
@@ -166,7 +184,7 @@
     </section>
 
     <!-- 3. Contacto Directo -->
-    <section id="contacto" class="bg-ink text-paper py-20">
+    <section id="contacto" class="bg-ink text-paper py-20 dark:border-t dark:border-mist/10">
       <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-start">
         <div class="space-y-6">
           <span class="text-xs font-extrabold uppercase tracking-widest text-mist/70 block">Alianzas comerciales</span>
@@ -218,7 +236,7 @@
   </a>
 
   <!-- MODAL DE CATERING -->
-  <dialog id="cateringModal" aria-labelledby="cateringTitle" class="m-auto p-0 rounded-2xl w-[calc(100%-2.5rem)] max-w-lg bg-paper text-navy">
+  <dialog id="cateringModal" aria-labelledby="cateringTitle" class="m-auto p-0 rounded-2xl w-[calc(100%-2.5rem)] max-w-lg bg-surface text-fg border border-fg/15">
     <div class="p-7 md:p-9">
       <div class="flex items-start justify-between gap-4 mb-4">
         <h2 id="cateringTitle" class="text-2xl font-extrabold leading-tight">Catering para empresas</h2>
@@ -229,13 +247,13 @@
       <ul class="list-disc pl-5 mb-5 space-y-1"><li>Compra de alimentos</li><li>Elaboración de las comidas</li><li>Entrega en sitio</li></ul>
       <h3 class="font-extrabold mb-2">Para quién</h3>
       <ul class="list-disc pl-5 mb-7 space-y-1"><li>Empresas</li><li>Eventos corporativos</li><li>Comedores industriales</li></ul>
-      <a data-wa href="#" class="inline-block bg-navy hover:bg-royal text-mist font-semibold px-6 py-3 rounded-full transition-colors">Consultar por catering</a>
+      <a data-wa href="#" class="inline-block bg-fg hover:bg-accent text-surface font-semibold px-6 py-3 rounded-full transition-colors">Consultar por catering</a>
     </div>
   </dialog>
 
   <!-- MODAL DEL BROCHURE PDF (sin cambios de comportamiento) -->
   <div id="brochureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/85 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalBrochureTitle">
-    <div class="bg-paper text-navy w-full max-w-5xl h-[90dvh] rounded-2xl shadow-2xl border border-navy/20 flex flex-col overflow-hidden">
+    <div class="bg-surface text-fg w-full max-w-5xl h-[90dvh] rounded-2xl shadow-2xl border border-fg/20 flex flex-col overflow-hidden">
 
       <div class="px-4 sm:px-6 py-3.5 bg-navy text-paper flex items-center justify-between gap-4 shrink-0">
         <div class="flex items-center gap-3 min-w-0">
@@ -259,9 +277,9 @@
       <div class="flex-1 bg-ink/10 relative">
         <iframe id="brochureFrame" title="Brochure de Servicios GMS C.A." class="w-full h-full border-0"></iframe>
 
-        <div class="sm:hidden absolute bottom-4 inset-x-4 bg-paper/95 border border-navy/20 p-3 rounded-xl shadow-lg flex items-center justify-between gap-3 text-xs">
+        <div class="sm:hidden absolute bottom-4 inset-x-4 bg-surface/95 border border-fg/20 p-3 rounded-xl shadow-lg flex items-center justify-between gap-3 text-xs">
           <span>¿No ves el documento en pantalla?</span>
-          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="bg-navy text-mist font-bold px-3 py-1.5 rounded-full shrink-0">
+          <a href="./assets/docs/gms-brochure.pdf" target="_blank" rel="noopener" class="bg-fg text-surface font-bold px-3 py-1.5 rounded-full shrink-0">
             Ver PDF completo
           </a>
         </div>
@@ -302,6 +320,16 @@
       a.textContent = CONTACT.address;
     });
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* ===== MODO OSCURO (preferencia guardada; por defecto, la del sistema) ===== */
+    const themeToggle = document.getElementById('themeToggle');
+    const syncTheme = () => themeToggle.setAttribute('aria-checked', document.documentElement.classList.contains('dark'));
+    syncTheme();
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      syncTheme();
+      try { localStorage.setItem('gms-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+    });
 
     /* ===== MODAL BROCHURE ===== */
     const modal = document.getElementById('brochureModal');
